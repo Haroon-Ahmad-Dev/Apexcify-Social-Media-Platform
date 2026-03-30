@@ -1,0 +1,46 @@
+.theme-toggle {
+  --w: 56px;
+  position: relative;
+  width: var(--w);
+  height: 30px;
+  border-radius: 999px;
+  border: none;
+  display: inline-flex;
+  align-items: center;
+  padding: 4px;
+  gap: 6px;
+  background: var(--toggle-bg);
+  cursor: pointer;
+  box-shadow: var(--shadow-sm);
+  transition: background .25s ease, transform .15s ease;
+  overflow: hidden;
+}
+
+.theme-toggle .sun,
+.theme-toggle .moon {
+  font-size: 14px;
+  opacity: .85;
+  transition: transform .25s ease, opacity .25s ease;
+}
+
+.theme-toggle .knob {
+  position: absolute;
+  top: 4px;
+  left: 4px;
+  width: 22px;
+  height: 22px;
+  border-radius: 50%;
+  background: var(--surface);
+  box-shadow: 0 6px 18px rgba(2,6,23,0.12);
+  transform: translateX(0);
+  transition: transform .25s cubic-bezier(.2,.9,.3,1);
+}
+
+.theme-toggle.is-light .knob { transform: translateX(calc(var(--w) - 30px)); }
+.theme-toggle.is-light .sun { transform: translateX(-6px); opacity: .45; }
+.theme-toggle.is-light .moon { transform: translateX(0); opacity: 0.95; }
+.theme-toggle.is-dark .sun { transform: translateX(0); opacity: 0.95; }
+.theme-toggle.is-dark .moon { transform: translateX(6px); opacity: .45; }
+
+/* small focus ring */
+.theme-toggle:focus { outline: none; box-shadow: 0 0 0 4px rgba(99,102,241,0.12); }

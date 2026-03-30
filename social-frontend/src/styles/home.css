@@ -1,0 +1,65 @@
+/* src/styles/home.css */
+
+.home-wrap {
+  max-width: 1100px;
+  margin: 24px auto;
+  padding: 0 16px;
+}
+
+.hero {
+  background: linear-gradient(90deg, #4f46e5 0%, #06b6d4 100%);
+  color: white;
+  padding: 28px;
+  border-radius: 10px;
+  margin-bottom: 18px;
+  box-shadow: 0 6px 18px rgba(31,41,55,0.08);
+}
+
+.hero h1 {
+  margin: 0 0 6px;
+  font-size: 28px;
+}
+
+.hero-sub {
+  margin: 0;
+  opacity: 0.95;
+}
+
+.home-main {
+  display: grid;
+  grid-template-columns: 1fr 320px;
+  gap: 20px;
+}
+
+/* Posts column */
+.posts {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+}
+
+/* Sidebar */
+.sidebar .card {
+  background: #fff;
+  padding: 12px;
+  border-radius: 8px;
+  box-shadow: 0 4px 12px rgba(15,23,42,0.04);
+}
+
+/* Empty state */
+.empty {
+  padding: 12px;
+  color: #666;
+  background: #fff;
+  border-radius: 8px;
+}
+
+/* Post card adjustments (works with existing .post-card) */
+.post-card {
+  /* background: #fff; */
+  padding: 14px;
+  border-radius: 8px;
+  box-shadow: 0 2px 8px rgba(15,23,42,0.03);
+}
+
+
